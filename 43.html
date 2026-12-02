@@ -1,0 +1,48 @@
+Experiment No. 7.
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+Program: 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+<h2>Student Registration Form</h2>
+<form>
+    Name:
+    <input type="text" name="name" required
+           minlength="3" maxlength="30">
+    <br><br>
+    Email:
+    <input type="email" name="email" required>
+    <br><br>
+    Password:
+    <input type="password" name="password" required
+           minlength="8" maxlength="15">
+    <br><br>
+    Roll Number:
+    <input type="text" name="roll"
+           pattern="[0-9]+" required>
+    <br><br>
+    Age:
+    <input type="number" name="age"
+           min="16" max="30" required>
+    <br><br>
+    Gender:
+    <input type="radio" name="gender" required> Male
+    <input type="radio" name="gender"> Female
+    <br><br>
+    Course:
+    <select name="course" required>
+        <option value="">Select Course</option>
+        <option>CSE</option>
+        <option>IT</option>
+        <option>ECE</option>
+    </select>
+    <br><br>
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+</form>
+</body>
+</html>
+Output Screenshot :

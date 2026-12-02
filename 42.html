@@ -1,0 +1,45 @@
+Experiment No. 6.
+Aim: A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+Program: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body>
+<h2>Student Registration Form</h2>
+<form>
+    Name: <input type="text" name="name">
+    <br><br>
+    Password: <input type="password" name="password">
+    <br><br>
+    Roll Number: <input type="text" name="rollno">
+    <br><br>
+    Gender:
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <br><br>
+    Subjects:
+    <input type="checkbox" name="subject" value="C++"> C++
+    <input type="checkbox" name="subject" value="Java"> Java
+    <input type="checkbox" name="subject" value="IWT"> IWT
+    <br><br>
+    Select Course:
+    <select name="course">
+        <option>C++</option>
+        <option>JAVA</option>
+        <option selected>IWT</option>
+    </select>
+    <br><br>
+    Address:
+    <textarea rows="5" cols="50" name="address"></textarea>
+    <br><br>
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+    <input type="button" value="OK">
+</form>
+</body>
+</html>
+Output Screenshot :

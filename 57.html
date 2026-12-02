@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    div{
+      height: 100px;
+      width: 100px;
+      background-color: yellowgreen;
+      border: 2px solid green;
+     animation: animation2;
+      animation-duration: 2s;
+      animation-delay: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+
+    /*animation: animation1 2s linear 2s infinite reverse;*/
+    }
+
+    /*@keyframes animation1 {
+      from{
+background-color: blue;
+transform: translateX(0px);
+
+      }
+      to{
+background-color: rgb(152, 40, 59);
+transform: translateX(400px);
+
+      }*/
+
+      @keyframes animation2 {
+        0%{
+          background-color: yellow;
+         position: relative;
+         left: 0px;
+         top: 0px;
+        }
+        25%{
+          background-color: red;
+          position: relative;
+          left:300px;
+          top: 0px;
+        }
+        50%{
+          background-color: aqua;
+         position: relative;
+left: 200px;
+top: 200px;
+        }
+        75%{
+          background-color: yellowgreen;
+          position: relative;
+          left: 0px;
+          top:200px
+        }
+      }
+    
+  </style>
+</head>
+<body>
+  <div>
+    box1
+  </div>
+</body>
+</html>
